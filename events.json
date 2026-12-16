@@ -1,5 +1,16 @@
 [
   {
+    "name": "Pinawarra 43",
+    "category": "pinawarra",
+    "year": 2026,
+    "date": "2026-12-12",
+    "players": 31,
+    "winner": "James Chalki",
+    "points": 31.58,
+    "ifpaLink": "https://www.ifpapinball.com/tournaments/view.php?t=112846",
+    "matchplayLink": "https://app.matchplay.events/tournaments/283955"
+  },
+  {
     "name": "Illawarra Frenzy 0312",
     "category": "flipfrenzy",
     "year": 2026,
@@ -649,17 +660,6 @@
     "matchplayLink": ""
   },
   {
-    "name": "Illawarra Women's Masters",
-    "category": "other",
-    "year": 2026,
-    "date": "2026-04-05",
-    "players": 14,
-    "winner": "Pheobe Evans",
-    "points": 6.98,
-    "ifpaLink": "https://www.ifpapinball.com/tournaments/view.php?t=112152",
-    "matchplayLink": "https://app.matchplay.events/tournaments/241455"
-  },
-  {
     "name": "Illawarra Masters",
     "category": "other",
     "year": 2026,
@@ -668,6 +668,17 @@
     "winner": "Andrew Gliatis",
     "points": 45.69,
     "ifpaLink": "https://www.ifpapinball.com/tournaments/view.php?t=112151",
+    "matchplayLink": "https://app.matchplay.events/tournaments/241455"
+  },
+  {
+    "name": "Illawarra Women's Masters",
+    "category": "other",
+    "year": 2026,
+    "date": "2026-04-05",
+    "players": 14,
+    "winner": "Pheobe Evans",
+    "points": 6.98,
+    "ifpaLink": "https://www.ifpapinball.com/tournaments/view.php?t=112152",
     "matchplayLink": "https://app.matchplay.events/tournaments/241455"
   },
   {
