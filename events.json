@@ -1,5 +1,27 @@
 [
   {
+    "name": "Illawarra Xmas Frenzy",
+    "category": "flipfrenzy",
+    "year": 2026,
+    "date": "2026-12-19",
+    "players": 39,
+    "winner": "Daniel Craze",
+    "points": 12.31,
+    "ifpaLink": "https://www.ifpapinball.com/tournaments/view.php?t=122060",
+    "matchplayLink": "https://app.matchplay.events/tournaments/226797"
+  },
+  {
+    "name": "Illawarra Frenzy 1712",
+    "category": "flipfrenzy",
+    "year": 2026,
+    "date": "2026-12-17",
+    "players": 8,
+    "winner": "Ron Lengling",
+    "points": 2.44,
+    "ifpaLink": "https://www.ifpapinball.com/tournaments/view.php?t=122206",
+    "matchplayLink": ""
+  },
+  {
     "name": "Pinawarra 43",
     "category": "pinawarra",
     "year": 2026,
