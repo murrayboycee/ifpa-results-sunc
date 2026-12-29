@@ -1,12 +1,23 @@
 [
   {
+    "name": "Illawarra Best Game Boxing Day",
+    "category": "other",
+    "year": 2026,
+    "date": "2026-12-26",
+    "players": 22,
+    "winner": "Richard Rhodes",
+    "points": 12.53,
+    "ifpaLink": "https://www.ifpapinball.com/tournaments/view.php?t=123904",
+    "matchplayLink": "https://app.matchplay.events/tournaments/287620"
+  },
+  {
     "name": " Illawarra Tuesday League Seas 7 2026",
     "category": "tuesday",
     "year": 2026,
     "date": "2026-12-22",
     "players": 16,
     "winner": "Matt Roberts",
-    "points": 17.02,
+    "points": 17.01,
     "ifpaLink": "https://www.ifpapinball.com/tournaments/view.php?t=120193",
     "matchplayLink": "https://app.matchplay.events/series/6710"
   },
@@ -17,7 +28,7 @@
     "date": "2026-12-21",
     "players": 26,
     "winner": "Ryan Halstead",
-    "points": 29.34,
+    "points": 29.33,
     "ifpaLink": "https://www.ifpapinball.com/tournaments/view.php?t=122056",
     "matchplayLink": "https://app.matchplay.events/series/6709"
   },
@@ -50,7 +61,7 @@
     "date": "2026-12-12",
     "players": 31,
     "winner": "James Chalki",
-    "points": 31.58,
+    "points": 31.57,
     "ifpaLink": "https://www.ifpapinball.com/tournaments/view.php?t=112846",
     "matchplayLink": "https://app.matchplay.events/tournaments/283955"
   },
@@ -72,7 +83,7 @@
     "date": "2026-11-22",
     "players": 10,
     "winner": "Gail Muir",
-    "points": 2.31,
+    "points": 2.3,
     "ifpaLink": "https://www.ifpapinball.com/tournaments/view.php?t=114932",
     "matchplayLink": "https://app.matchplay.events/tournaments/285190"
   },
@@ -83,7 +94,7 @@
     "date": "2026-11-14",
     "players": 26,
     "winner": "Paul Jones AUS",
-    "points": 27.56,
+    "points": 27.54,
     "ifpaLink": "https://www.ifpapinball.com/tournaments/view.php?t=112854",
     "matchplayLink": "https://app.matchplay.events/tournaments/281320"
   },
@@ -105,7 +116,7 @@
     "date": "2026-11-03",
     "players": 20,
     "winner": "Jayson Walsh",
-    "points": 20.51,
+    "points": 20.5,
     "ifpaLink": "https://www.ifpapinball.com/tournaments/view.php?t=120195",
     "matchplayLink": "https://app.matchplay.events/series/6534"
   },
@@ -116,7 +127,7 @@
     "date": "2026-11-02",
     "players": 27,
     "winner": "Paul Soutter",
-    "points": 31.04,
+    "points": 31.03,
     "ifpaLink": "https://www.ifpapinball.com/tournaments/view.php?t=120194",
     "matchplayLink": "https://app.matchplay.events/series/6533"
   },
@@ -138,7 +149,7 @@
     "date": "2026-10-22",
     "players": 11,
     "winner": "Ron Lengling",
-    "points": 3.43,
+    "points": 3.71,
     "ifpaLink": "https://www.ifpapinball.com/tournaments/view.php?t=120053",
     "matchplayLink": "https://app.matchplay.events/tournaments/278611"
   },
@@ -149,7 +160,7 @@
     "date": "2026-10-10",
     "players": 28,
     "winner": "Andrew Gliatis",
-    "points": 28.68,
+    "points": 28.67,
     "ifpaLink": "https://www.ifpapinball.com/tournaments/view.php?t=112853",
     "matchplayLink": "https://app.matchplay.events/tournaments/273620"
   },
@@ -215,7 +226,7 @@
     "date": "2026-09-14",
     "players": 29,
     "winner": "Chad Mulheron",
-    "points": 32.17,
+    "points": 32.16,
     "ifpaLink": "https://www.ifpapinball.com/tournaments/view.php?t=115847",
     "matchplayLink": "https://app.matchplay.events/series/6248"
   },
@@ -226,7 +237,7 @@
     "date": "2026-09-12",
     "players": 26,
     "winner": "Steve Chalki",
-    "points": 28.31,
+    "points": 28.3,
     "ifpaLink": "https://www.ifpapinball.com/tournaments/view.php?t=112852",
     "matchplayLink": "https://app.matchplay.events/tournaments/267006"
   },
@@ -297,26 +308,26 @@
     "matchplayLink": "https://app.matchplay.events/tournaments/266210"
   },
   {
-    "name": "IPO Strikes",
-    "category": "other",
-    "year": 2026,
-    "date": "2026-08-09",
-    "players": 45,
-    "winner": "Sue Hantzi",
-    "points": 19.06,
-    "ifpaLink": "https://www.ifpapinball.com/tournaments/view.php?t=117759",
-    "matchplayLink": ""
-  },
-  {
     "name": "Illawarra Pinball Open",
     "category": "other",
     "year": 2026,
     "date": "2026-08-09",
     "players": 85,
     "winner": "Pat Nichols",
-    "points": 107.37,
+    "points": 107.34,
     "ifpaLink": "https://www.ifpapinball.com/tournaments/view.php?t=117761",
     "matchplayLink": "https://app.matchplay.events/tournaments/263673"
+  },
+  {
+    "name": "IPO Strikes",
+    "category": "other",
+    "year": 2026,
+    "date": "2026-08-09",
+    "players": 45,
+    "winner": "Sue Hantzi",
+    "points": 19.04,
+    "ifpaLink": "https://www.ifpapinball.com/tournaments/view.php?t=117759",
+    "matchplayLink": ""
   },
   {
     "name": "Pinawarra 39",
@@ -325,7 +336,7 @@
     "date": "2026-08-07",
     "players": 61,
     "winner": "Josh Burke",
-    "points": 75.6,
+    "points": 75.59,
     "ifpaLink": "https://www.ifpapinball.com/tournaments/view.php?t=117760",
     "matchplayLink": "https://app.matchplay.events/tournaments/265578"
   },
@@ -347,7 +358,7 @@
     "date": "2026-07-26",
     "players": 13,
     "winner": "Susie Morgan",
-    "points": 3.27,
+    "points": 3.26,
     "ifpaLink": "https://www.ifpapinball.com/tournaments/view.php?t=114929",
     "matchplayLink": "https://app.matchplay.events/tournaments/263217"
   },
@@ -369,7 +380,7 @@
     "date": "2026-07-21",
     "players": 20,
     "winner": "Ron Lengling",
-    "points": 18.79,
+    "points": 18.78,
     "ifpaLink": "https://www.ifpapinball.com/tournaments/view.php?t=115846",
     "matchplayLink": "https://app.matchplay.events/series/5995"
   },
@@ -380,7 +391,7 @@
     "date": "2026-07-20",
     "players": 27,
     "winner": "Stuart Hunt",
-    "points": 27.38,
+    "points": 27.37,
     "ifpaLink": "https://www.ifpapinball.com/tournaments/view.php?t=115845",
     "matchplayLink": "https://app.matchplay.events/series/5994"
   },
@@ -391,7 +402,7 @@
     "date": "2026-07-16",
     "players": 12,
     "winner": "Murray Boyce",
-    "points": 0,
+    "points": 4.54,
     "ifpaLink": "https://www.ifpapinball.com/tournaments/view.php?t=116327",
     "matchplayLink": "https://app.matchplay.events/tournaments/260159"
   },
@@ -402,7 +413,7 @@
     "date": "2026-07-11",
     "players": 22,
     "winner": "Jayson Walsh",
-    "points": 20.9,
+    "points": 20.89,
     "ifpaLink": "https://www.ifpapinball.com/tournaments/view.php?t=112850",
     "matchplayLink": "https://app.matchplay.events/tournaments/259953"
   },
@@ -479,7 +490,7 @@
     "date": "2026-06-07",
     "players": 18,
     "winner": "Matt Roberts",
-    "points": 7.48,
+    "points": 7.47,
     "ifpaLink": "https://www.ifpapinball.com/tournaments/view.php?t=114017",
     "matchplayLink": "https://app.matchplay.events/tournaments/253514"
   },
@@ -523,7 +534,7 @@
     "date": "2026-06-02",
     "players": 19,
     "winner": "Jayson Walsh",
-    "points": 0,
+    "points": 20.61,
     "ifpaLink": "https://www.ifpapinball.com/tournaments/view.php?t=113984",
     "matchplayLink": "https://app.matchplay.events/series/5819"
   },
@@ -534,7 +545,7 @@
     "date": "2026-06-01",
     "players": 23,
     "winner": "Ron Lengling",
-    "points": 22.8,
+    "points": 22.79,
     "ifpaLink": "https://www.ifpapinball.com/tournaments/view.php?t=113983",
     "matchplayLink": "https://app.matchplay.events/series/5818"
   },
@@ -556,7 +567,7 @@
     "date": "2026-05-21",
     "players": 16,
     "winner": "Paul Soutter",
-    "points": 5.72,
+    "points": 5.71,
     "ifpaLink": "https://www.ifpapinball.com/tournaments/view.php?t=107539",
     "matchplayLink": "https://app.matchplay.events/tournaments/252528"
   },
@@ -567,7 +578,7 @@
     "date": "2026-05-17",
     "players": 12,
     "winner": "JayTee Saward",
-    "points": 0,
+    "points": 5.79,
     "ifpaLink": "https://www.ifpapinball.com/tournaments/view.php?t=114018",
     "matchplayLink": "https://app.matchplay.events/tournaments/250738"
   },
@@ -600,7 +611,7 @@
     "date": "2026-05-03",
     "players": 37,
     "winner": "James Searby",
-    "points": 45.76,
+    "points": 45.74,
     "ifpaLink": "https://www.ifpapinball.com/tournaments/view.php?t=112848",
     "matchplayLink": "https://app.matchplay.events/tournaments/248273"
   },
@@ -622,7 +633,7 @@
     "date": "2026-04-23",
     "players": 19,
     "winner": "Paul Jones AUS",
-    "points": 8.06,
+    "points": 7.66,
     "ifpaLink": "https://www.ifpapinball.com/tournaments/view.php?t=107536",
     "matchplayLink": "https://app.matchplay.events/tournaments/247206"
   },
@@ -704,17 +715,6 @@
     "matchplayLink": ""
   },
   {
-    "name": "Illawarra Masters",
-    "category": "other",
-    "year": 2026,
-    "date": "2026-04-05",
-    "players": 37,
-    "winner": "Andrew Gliatis",
-    "points": 45.69,
-    "ifpaLink": "https://www.ifpapinball.com/tournaments/view.php?t=112151",
-    "matchplayLink": "https://app.matchplay.events/tournaments/241455"
-  },
-  {
     "name": "Illawarra Women's Masters",
     "category": "other",
     "year": 2026,
@@ -723,6 +723,17 @@
     "winner": "Pheobe Evans",
     "points": 6.98,
     "ifpaLink": "https://www.ifpapinball.com/tournaments/view.php?t=112152",
+    "matchplayLink": "https://app.matchplay.events/tournaments/241455"
+  },
+  {
+    "name": "Illawarra Masters",
+    "category": "other",
+    "year": 2026,
+    "date": "2026-04-05",
+    "players": 37,
+    "winner": "Andrew Gliatis",
+    "points": 45.69,
+    "ifpaLink": "https://www.ifpapinball.com/tournaments/view.php?t=112151",
     "matchplayLink": "https://app.matchplay.events/tournaments/241455"
   },
   {
@@ -781,17 +792,6 @@
     "matchplayLink": "https://app.matchplay.events/tournaments/241443"
   },
   {
-    "name": "ACS Strikes (Side Comp)",
-    "category": "other",
-    "year": 2026,
-    "date": "2026-03-22",
-    "players": 105,
-    "winner": "Peter Menzel",
-    "points": 40.38,
-    "ifpaLink": "https://www.ifpapinball.com/tournaments/view.php?t=111651",
-    "matchplayLink": "https://app.matchplay.events/tournaments/240363"
-  },
-  {
     "name": "ACS Best Game (Side Comp)",
     "category": "other",
     "year": 2026,
@@ -801,6 +801,17 @@
     "points": 62,
     "ifpaLink": "https://www.ifpapinball.com/tournaments/view.php?t=111652",
     "matchplayLink": "https://app.matchplay.events/tournaments/240366"
+  },
+  {
+    "name": "ACS Strikes (Side Comp)",
+    "category": "other",
+    "year": 2026,
+    "date": "2026-03-22",
+    "players": 105,
+    "winner": "Peter Menzel",
+    "points": 40.38,
+    "ifpaLink": "https://www.ifpapinball.com/tournaments/view.php?t=111651",
+    "matchplayLink": "https://app.matchplay.events/tournaments/240363"
   },
   {
     "name": "Target Matchplay (ACS Side Comp). ",
@@ -1073,7 +1084,7 @@
     "date": "2026-01-01",
     "players": 22,
     "winner": "Jayson Walsh",
-    "points": 0,
+    "points": 15.32,
     "ifpaLink": "https://www.ifpapinball.com/tournaments/view.php?t=106334",
     "matchplayLink": "https://app.matchplay.events/tournaments/227051"
   },
@@ -1518,17 +1529,6 @@
     "matchplayLink": ""
   },
   {
-    "name": "Illawarra Masters Group Matchplay",
-    "category": "other",
-    "year": 2025,
-    "date": "2025-04-20",
-    "players": 38,
-    "winner": "Andrew Gliatis",
-    "points": 41.88,
-    "ifpaLink": "https://www.ifpapinball.com/tournaments/view.php?t=94247",
-    "matchplayLink": "https://app.matchplay.events/tournaments/188321"
-  },
-  {
     "name": "Illawarra Masters Card-based Best Game",
     "category": "other",
     "year": 2025,
@@ -1538,6 +1538,17 @@
     "points": 25.87,
     "ifpaLink": "https://www.ifpapinball.com/tournaments/view.php?t=94246",
     "matchplayLink": "https://app.matchplay.events/tournaments/188320"
+  },
+  {
+    "name": "Illawarra Masters Group Matchplay",
+    "category": "other",
+    "year": 2025,
+    "date": "2025-04-20",
+    "players": 38,
+    "winner": "Andrew Gliatis",
+    "points": 41.88,
+    "ifpaLink": "https://www.ifpapinball.com/tournaments/view.php?t=94247",
+    "matchplayLink": "https://app.matchplay.events/tournaments/188321"
   },
   {
     "name": "Illawarra Masters Target Matchplay",
